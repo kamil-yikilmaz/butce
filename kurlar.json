@@ -1,20 +1,20 @@
 {
-  "tarih": "30.11.2026",
-  "guncellenme": "2026-12-01T09:39:43.471Z",
+  "tarih": "02.12.2026",
+  "guncellenme": "2026-12-02T16:31:51.758Z",
   "usd": {
     "kod": "USD",
     "isim": "ABD DOLARI",
-    "efektifAlis": 50.684,
-    "efektifSatis": 50.8871,
-    "dovizAlis": 50.7195,
-    "dovizSatis": 50.8109
+    "efektifAlis": 50.7322,
+    "efektifSatis": 50.9355,
+    "dovizAlis": 50.7677,
+    "dovizSatis": 50.8592
   },
   "eur": {
     "kod": "EUR",
     "isim": "EURO",
-    "efektifAlis": 55.2959,
-    "efektifSatis": 55.5174,
-    "dovizAlis": 55.3346,
-    "dovizSatis": 55.4343
+    "efektifAlis": 55.1053,
+    "efektifSatis": 55.3261,
+    "dovizAlis": 55.1439,
+    "dovizSatis": 55.2432
   }
 }
