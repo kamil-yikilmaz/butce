@@ -30,8 +30,7 @@ const BILINEN_TABLOLAR = [
   'odemeler',
   'odeme_durum',
   'odeme_tutar',
-  'kullanici_izinleri',
-  'patates_veriler'
+  'kullanici_izinleri'
 ];
 
 // Supabase OpenAPI şemasından ek tablolar varsa dinamik keşfet
@@ -168,11 +167,8 @@ async function calistir() {
   });
   const oddRows = veritabani.odeme_durum || [];
   const odtRows = veritabani.odeme_tutar || [];
-  const patRows = veritabani.patates_veriler || [];
 
   const a = ayarRows[0] || {};
-  const patRow = patRows[0] || {};
-  const patVeri = (patRow && patRow.veri && typeof patRow.veri === 'object') ? patRow.veri : {};
 
   const state = {
     savedAt: Date.now(),
@@ -246,13 +242,7 @@ async function calistir() {
         odenen: d,
         tutarlar: t
       };
-    }),
-    patates: {
-      cuvalTipleri: Array.isArray(patVeri.cuvalTipleri) ? patVeri.cuvalTipleri : [],
-      sevkiyatlar: Array.isArray(patVeri.sevkiyatlar) ? patVeri.sevkiyatlar : [],
-      aracYuklemeler: Array.isArray(patVeri.aracYuklemeler) ? patVeri.aracYuklemeler : [],
-      siparisler: Array.isArray(patVeri.siparisler) ? patVeri.siparisler : []
-    }
+    })
   };
 
   // EKSİKSİZ TAM VERİTABANI YEDEK PAKETİ
